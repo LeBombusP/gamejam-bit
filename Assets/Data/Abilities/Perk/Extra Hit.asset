@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e362ebf795514b319264472b440d6b75, type: 3}
+  m_Name: Extra Hit
+  m_EditorClassIdentifier: Assembly-CSharp::PassivePerk
+  displayName: Extra Hit
+  description: Survive <color=#5CD65C>one extra hit</color>. Regenerates <color=#5CD65C>30s</color> after it breaks.
+  icon: {fileID: 21300000, guid: 6c50becfe00d245b9b44170ae3f2a041, type: 3}
+  modifiers:
+  - stat: 2
+    mode: 0
+    value: 1
+  - stat: 4
+    mode: 0
+    value: 30
+  timeMultiplier: 1.25
